@@ -7,4 +7,5 @@ def main():
     resultado = dobra(valor)
     print("O dobro é:", resultado)
 
-main()
+if (__name__ == "__main__"):
+    main()
