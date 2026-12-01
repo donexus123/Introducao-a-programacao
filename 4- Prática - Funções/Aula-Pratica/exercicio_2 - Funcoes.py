@@ -17,4 +17,5 @@ def main():
     print("Com operador:", potencia_com_operador(n1, n2))
     print("Sem operador:", potencia_sem_operador(n1, n2))
 
-main()
+if (__name__ == "__main__"):
+    main()
